@@ -22,10 +22,12 @@ import csv
 import sys
 import urllib.request
 
-BASE_URL = "https://www.pccomponentes.com/portatiles?price_from=451&price_to=783"
+BASE_URL = "https://www.pccomponentes.com/categorias/portatiles?price_from=400&price_to=800"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                  "(KHTML, like Gecko) Chrome/122.0 Safari/537.36"
+                  "(KHTML, like Gecko) Chrome/143.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml",
+    "Accept-Language": "es-ES,es;q=0.9",
 }
 
 CPU_TIERS = [
